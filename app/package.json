@@ -1,0 +1,24 @@
+{
+  "name": "stillwater-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json && vite build"
+  },
+  "dependencies": {
+    "@noir-wallet/sdk": "2.2.1",
+    "@zama-fhe/sdk": "3.10.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "viem": "2.58.15"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "@vitejs/plugin-react": "5.1.0",
+    "typescript": "5.9.3",
+    "vite": "7.2.0"
+  }
+}

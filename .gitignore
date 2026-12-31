@@ -1,0 +1,9 @@
+target/
+node_modules/
+contracts/artifacts/
+contracts/cache/
+dist/
+.env*
+*.secret.json
+.run/
+app/public/local.json

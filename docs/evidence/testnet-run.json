@@ -1,0 +1,262 @@
+{
+  "network": "BSC testnet (97) + Zcash testnet",
+  "contract": "0x484518c5709392589bc5d0de771e9071df4ebdae",
+  "token": "0x0b22a5d612be9db2673af5e8b8261190b9a010d0",
+  "runs": [
+    {
+      "kind": "expire",
+      "steps": [
+        {
+          "step": "saver: approve",
+          "chain": "bsc",
+          "tx": "0xa85a8e6d32f39f14bb325faaf0f34685ae64588dc1d9efaa0c75428c053b2924",
+          "at": "2026-12-31T19:41:35.378Z"
+        },
+        {
+          "step": "saver: offer",
+          "chain": "bsc",
+          "tx": "0x433045385c6bd4ee38938a40045e500f45718f1abea1fe6dabcc1509b2867ce8",
+          "at": "2026-12-31T19:41:36.589Z"
+        },
+        {
+          "step": "buyer: approve",
+          "chain": "bsc",
+          "tx": "0xfa0eda6514bcc4d0e9fafe65916448aa77c006180ec4be98aa9c857fa0b747ca",
+          "at": "2026-12-31T19:42:18.082Z"
+        },
+        {
+          "step": "buyer: accept",
+          "chain": "bsc",
+          "tx": "0xe5b9ccc8a4a2adf4972c1b525b7043d6e5e51f00c300c2a87b72ad9e77c1de23",
+          "at": "2026-12-31T19:42:19.335Z"
+        },
+        {
+          "step": "saver: respond",
+          "chain": "bsc",
+          "tx": "0x1974c6a2bd52d0329a3b7e626dbdac3a6e3db623dea0861fbebd1f91f877fc25",
+          "at": "2026-12-31T19:43:07.588Z"
+        },
+        {
+          "step": "buyer: pick",
+          "chain": "bsc",
+          "tx": "0xacafd21d78858d566adaa1944cfb74cafbdf8fd8d2041c326fe80c313f895ecd",
+          "at": "2026-12-31T19:44:03.726Z"
+        },
+        {
+          "step": "saver: deposit 0.01 TAZ to the joint address (helper demo wallet)",
+          "chain": "zcash",
+          "tx": "f259699782a50e892db39d1e8c9a9eac70b410df71310ad202c3452d06f6e3c2",
+          "at": "2026-12-31T19:45:02.372Z"
+        },
+        {
+          "step": "buyer: confirm",
+          "chain": "bsc",
+          "tx": "0xcfe98243251b5162454ec53018a87e798530529715f0517e75196254a2d1993b",
+          "at": "2026-12-31T19:46:21.224Z"
+        },
+        {
+          "step": "saver: expire",
+          "chain": "bsc",
+          "tx": "0x1612cfe84c7789932d6d899977c080bbcf0f57cbb06047c76c3248edbf78b7f7",
+          "at": "2026-12-31T20:39:54.283Z"
+        },
+        {
+          "step": "saver: sweep the joint address",
+          "chain": "zcash",
+          "tx": "8519afe74984c5c49649ea341101c091e7c7fd3dec5a3262ae9403d7259c3137",
+          "at": "2026-12-31T20:40:30.241Z"
+        },
+        {
+          "step": "saver: settle",
+          "chain": "bsc",
+          "tx": "0x0567a76c4911a1f1e4dd6a06ffa04a50d3240687f2e2ed790652c3f0459b7583",
+          "at": "2026-12-31T20:50:07.893Z"
+        },
+        {
+          "step": "saver: withdraw",
+          "chain": "bsc",
+          "tx": "0x2b5d08da886b8e0783e49abb14a9c08a2dc7d979dcf71146a2e3a7fcebc713d0",
+          "at": "2026-12-31T20:50:29.720Z"
+        },
+        {
+          "step": "buyer: withdraw",
+          "chain": "bsc",
+          "tx": "0xb177484a679b06eb1a73b4164e5b7ecfbe8a217ec24c56cd6b0b27a0385e93f9",
+          "at": "2026-12-31T20:50:35.127Z"
+        }
+      ],
+      "notes": [
+        "saver checked the 7 opened buyer halves: all correct",
+        "saver opened the other half and swept 0.01 TAZ, less the fee",
+        "ended Settled"
+      ],
+      "id": "1",
+      "address": "utest1f56jm9j025qgfaw5mryt7xcs2utnlxrp0ej9vh0hau4rhxtfsf8euv5gnkqy29tfkc770rdnlhu9s5udau9d0etfl44u5cucwssswwqt",
+      "swept": true,
+      "done": true
+    },
+    {
+      "kind": "buy",
+      "steps": [
+        {
+          "step": "saver: approve",
+          "chain": "bsc",
+          "tx": "0xe6587eda512af3d4618f5b8d905fcfb6147fa1883ac6519dc284e203e922cc53",
+          "at": "2026-12-31T19:41:38.262Z"
+        },
+        {
+          "step": "saver: offer",
+          "chain": "bsc",
+          "tx": "0x01d67d8df2dacb0ec7ab7513f648eed9b09ef8ad42f7398808ebc29d1a55e111",
+          "at": "2026-12-31T19:41:38.990Z"
+        },
+        {
+          "step": "buyer: approve",
+          "chain": "bsc",
+          "tx": "0xfc27d6feee02e3f2ad963b975c54c28d0f70dfed8ca93a1d7dfc8dbf65938e3c",
+          "at": "2026-12-31T19:42:25.811Z"
+        },
+        {
+          "step": "buyer: accept",
+          "chain": "bsc",
+          "tx": "0xbb6d64e34d3edc2accd0204a7b0a34a38b4841b15f0e4e11dbb9679273e90939",
+          "at": "2026-12-31T19:42:27.029Z"
+        },
+        {
+          "step": "saver: respond",
+          "chain": "bsc",
+          "tx": "0xdb3f1e69eb3c7df4743da5bea311be60f8df72b250943a80a96f616f99baa63f",
+          "at": "2026-12-31T19:43:20.434Z"
+        },
+        {
+          "step": "buyer: pick",
+          "chain": "bsc",
+          "tx": "0x91dc14f50eacb7e96e14ed024742e9b7e7d320550d8c67494925f1eab07928cd",
+          "at": "2026-12-31T19:44:14.067Z"
+        },
+        {
+          "step": "saver: deposit 0.01 TAZ to the joint address (helper demo wallet)",
+          "chain": "zcash",
+          "tx": "4be4e924d777d24a9fa6aba5da2e2482834cb5ec3ac8308094266ced878f613f",
+          "at": "2026-12-31T19:46:29.713Z"
+        },
+        {
+          "step": "buyer: confirm",
+          "chain": "bsc",
+          "tx": "0x61e502d0be9add16ae9fa4aec82c2da3d4324174068c2ce397be24096c9415be",
+          "at": "2026-12-31T19:48:13.609Z"
+        },
+        {
+          "step": "buyer: approve",
+          "chain": "bsc",
+          "tx": "0x2baefc664741bd5ed41f01dbbd2b28843681af54b2bfa01df9aee771ee546259",
+          "at": "2026-12-31T19:48:35.970Z"
+        },
+        {
+          "step": "buyer: exercise",
+          "chain": "bsc",
+          "tx": "0x3793c379370ff2addd31979193aacf0122d18a00ca3a1f875bdbd6683e2fd797",
+          "at": "2026-12-31T19:48:37.222Z"
+        },
+        {
+          "step": "buyer: sweep the joint address",
+          "chain": "zcash",
+          "tx": "3ae75b4b7ef3cabee5d27cddc792c3000ccb0d3cdf6d1a1462db6e49897c4722",
+          "at": "2026-12-31T19:49:09.835Z"
+        },
+        {
+          "step": "buyer: settle",
+          "chain": "bsc",
+          "tx": "0x8787e38f6fafe7431097589d15d7531bb7fb62d16a556bec0f6d92bd53aee939",
+          "at": "2026-12-31T19:58:40.490Z"
+        },
+        {
+          "step": "saver: withdraw",
+          "chain": "bsc",
+          "tx": "0x628328e80fc52180cae16b255617c7521c92f36196b7ac49aa064b8d18d38107",
+          "at": "2026-12-31T19:59:02.836Z"
+        },
+        {
+          "step": "buyer: withdraw",
+          "chain": "bsc",
+          "tx": "0xd635ec6e5149804363143e4287c98f1b460c4f022bd977206f3c060d280092a3",
+          "at": "2026-12-31T19:59:04.225Z"
+        }
+      ],
+      "notes": [
+        "saver checked the 7 opened buyer halves: all correct",
+        "buyer opened the other half and swept 0.01 TAZ, less the fee",
+        "ended Settled"
+      ],
+      "id": "2",
+      "address": "utest16qvtjft9aur9pepskuqynprffx49ekacw7644wj2yl5lkfy0efm5z5dvnpqpddrczg7v6vd8lgmr2z83s0clpefwfgnykzs2ngs38phz",
+      "swept": true,
+      "done": true
+    },
+    {
+      "kind": "cheat",
+      "steps": [
+        {
+          "step": "saver: approve",
+          "chain": "bsc",
+          "tx": "0x85fe06763d34f479a66708e1585dd2209efc669bd6ea5dfb63b6532efe206b48",
+          "at": "2026-12-31T19:41:40.710Z"
+        },
+        {
+          "step": "saver: offer",
+          "chain": "bsc",
+          "tx": "0x8aa3c83c12d821cb00aaeb02a225783360dc1676ba22ee5038ea4722b076f05e",
+          "at": "2026-12-31T19:41:45.916Z"
+        },
+        {
+          "step": "buyer: approve",
+          "chain": "bsc",
+          "tx": "0x20aba3b319965d3192191dafe7dfc5cbb23815ffa5aecaafd3a3f64238135937",
+          "at": "2026-12-31T19:42:33.229Z"
+        },
+        {
+          "step": "buyer: accept",
+          "chain": "bsc",
+          "tx": "0x5eb5d87f8be2119cb240561f79b67f8465bdc5a90d2e5f4a0c78c81d10f497eb",
+          "at": "2026-12-31T19:42:34.457Z"
+        },
+        {
+          "step": "saver: respond",
+          "chain": "bsc",
+          "tx": "0x8df794b8ac43a0d14058631f2b6e36868dd17a0fe551bade7e36575f0f1a36b4",
+          "at": "2026-12-31T19:43:33.615Z"
+        },
+        {
+          "step": "buyer: pick",
+          "chain": "bsc",
+          "tx": "0xccefcf431edbcab189cb10c929fa02bc10f684448bb4351e2a37a54fd3a9a77d",
+          "at": "2026-12-31T19:44:24.153Z"
+        },
+        {
+          "step": "buyer: dispute",
+          "chain": "bsc",
+          "tx": "0xc63972706c52d191c8cdb9558a50430381cd9f428b0c10d8f3ecaa5c68eed59b",
+          "at": "2026-12-31T19:44:31.710Z"
+        },
+        {
+          "step": "buyer: resolve",
+          "chain": "bsc",
+          "tx": "0xb6f4bb50db3eff57605c1c168a89477b5b212d659623405ca71708fd57de0ac7",
+          "at": "2026-12-31T19:45:20.912Z"
+        },
+        {
+          "step": "buyer: withdraw",
+          "chain": "bsc",
+          "tx": "0xcb687d050477a9ab441d2054f7198e721ce33a24c885057cada01cfbb184dd64",
+          "at": "2026-12-31T19:45:52.279Z"
+        }
+      ],
+      "notes": [
+        "saver checked the 7 opened buyer halves: all correct",
+        "ended Closed"
+      ],
+      "id": "3",
+      "done": true
+    }
+  ]
+}

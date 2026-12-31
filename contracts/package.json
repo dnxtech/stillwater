@@ -1,0 +1,25 @@
+{
+  "name": "stillwater-contracts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test",
+    "e2e": "hardhat run scripts/e2e.ts",
+    "local": "hardhat run scripts/local-demo.ts",
+    "deploy": "hardhat run scripts/deploy.ts"
+  },
+  "dependencies": {
+    "@fhevm/solidity": "0.14.9"
+  },
+  "devDependencies": {
+    "@fhevm/hardhat-plugin-v3": "0.14.2",
+    "@fhevm/sdk": "0.14.9",
+    "@nomicfoundation/hardhat-node-test-runner": "3.1.3",
+    "@nomicfoundation/hardhat-viem": "3.1.1",
+    "@types/node": "26.6.12",
+    "hardhat": "3.25.0",
+    "typescript": "5.9.3",
+    "viem": "2.58.15"
+  }
+}
