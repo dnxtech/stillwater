@@ -17,6 +17,9 @@ export function helperClient(url: string, token: string) {
       method: 'POST',
       headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' },
       body: JSON.stringify(body),
+    }).catch(() => {
+      const origin = typeof location === 'undefined' ? '' : ` with --origin ${location.origin}`;
+      throw new Error(`Cannot reach the helper at ${url}. Start it${origin}, and if your browser asks to let this page reach apps on your device, click Allow.`);
     });
     const reply = (await response.json()) as T & { error?: string };
     if (!response.ok) throw new Error(`Helper: ${reply.error ?? response.status}`);

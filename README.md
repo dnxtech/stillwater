@@ -139,6 +139,10 @@ The contracts are deployed and the app already points at them (`app/src/deployme
 
 2. `(cd app && npm run dev)`, open <http://localhost:5173>, paste the token, connect the wallet.
 
+   Or use the hosted app, <https://dnxtech.github.io/stillwater/>: start the helper with
+   `--origin https://dnxtech.github.io` instead, and click **Allow** when the browser asks to let the page reach apps on
+   your device.
+
 To try both sides on one machine, give the second helper `--port 8788 --seed-file ~/.stillwater/buyer.seed` and use a
 second browser profile.
 

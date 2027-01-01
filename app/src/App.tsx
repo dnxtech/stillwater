@@ -157,7 +157,10 @@ export function App() {
       {!isLocal && deployed && !session && (
         <section className="panel">
           <h2>Connect</h2>
-          <p>Start the helper on your machine, then paste the token it prints. Your Zcash keys never leave it.</p>
+          <p>
+            Start the helper on your machine, then paste the token it prints. Your Zcash keys never leave it. If your browser
+            asks to let this page reach apps on your device, click Allow: that is how it talks to the helper.
+          </p>
           <code>stillwater-signer serve --network testnet --origin {location.origin}</code>
           <label>
             Helper address
