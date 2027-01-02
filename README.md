@@ -40,6 +40,12 @@ proved on chain (Zama decrypts it publicly, the contract checks it against its c
 their bond. **A cheat therefore succeeds 1 time in 8**, and otherwise costs the bond, as long as the other side is
 online to dispute before the deadline.
 
+**Not for real funds as designed.** The spend key here is two random halves, not derived from a seed phrase. On
+23 December 2026 the [Zcash Foundation advised against building anything new on FROST](https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs),
+because the planned post-quantum recovery does not work for FROST's keys, which have no seed phrase either.
+Stillwater does not use FROST, but we expect the same limit: ZEC held at a Stillwater address may not be recoverable
+after that upgrade.
+
 The full design, the state table and the limits are in the
 [design document](docs/design.md).
 
